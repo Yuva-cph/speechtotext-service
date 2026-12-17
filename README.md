@@ -111,3 +111,4 @@ Docker image if the tests pass. CI sets `MODEL_SIZE=tiny` to keep tests small.
 - `sample.mp3` and `sample1.mp4` are local sample media. `.dockerignore`
   excludes media files, the virtual environment, caches, and bytecode from
   Docker build context.
+
